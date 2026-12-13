@@ -5,6 +5,10 @@
 This repository contains the implementation of a machine learning project
 that predicts customer churn using the Telco Customer Churn dataset.
 
+source: https://www.kaggle.com/datasets/blastchar/telco-customer-churn?utm_source=chatgpt.com
+
+
+
 ## Project Objectives
 
 - Perform exploratory data analysis.
